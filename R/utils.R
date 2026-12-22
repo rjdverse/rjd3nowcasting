@@ -130,7 +130,6 @@ NULL
             transformed_data = rjd3toolkit::result(jrslts, "input_transformed"),
             factors = rjd3toolkit::result(jrslts, "factors"),
             factors_stderr = rjd3toolkit::result(jrslts, "factors_stderr"),
-            factors = rjd3toolkit::result(jrslts, "factors"),
             residuals = rjd3toolkit::result(jrslts, "residuals"),
             standard_residuals = rjd3toolkit::result(jrslts, "residuals_standardized")
         )
